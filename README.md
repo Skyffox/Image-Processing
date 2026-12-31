@@ -1,4 +1,4 @@
-# Beeldbewerken
+# Image Processing
 
 Lab exercises for the *Beeldbewerken* (Image Processing) course from 2019, written as Jupyter notebooks. Each notebook combines the theory, a Python implementation and the
 resulting images.
